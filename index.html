@@ -3,7 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Prince Gupta featuring responsive web development projects built with HTML, CSS, and ES6 JavaScript modules." />
   <title>Prince Gupta — Portfolio</title>
+  <link rel="preload" href="css/style.css" as="style" />
+  <link rel="modulepreload" href="./js/data.js" />
+  <link rel="modulepreload" href="./js/utils.js" />
+  <link rel="modulepreload" href="./js/render.js" />
   <link rel="stylesheet" href="css/style.css" />
   <script type="module" src="./js/main.js"></script>
 </head>
@@ -11,7 +16,7 @@
   <header class="site-header">
     <div class="nav-wrap">
       <a class="brand" href="#about">Prince Gupta</a>
-      <nav>
+      <nav aria-label="Primary navigation">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects-section">Projects</a>
@@ -28,6 +33,8 @@
         alt="Profile avatar of Prince Gupta"
         width="104"
         height="104"
+        fetchpriority="high"
+        decoding="async"
       />
       <div>
         <h1>Hi, I'm Prince Gupta</h1>
