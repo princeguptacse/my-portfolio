@@ -3,99 +3,78 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Modular portfolio application built with ES6 JavaScript modules." />
-  <title>Prince Gupta — Modular Portfolio</title>
+  <meta name="description" content="Personal portfolio website of Prince Gupta showcasing web development projects." />
+  <title>Prince Gupta — Portfolio</title>
   <link rel="stylesheet" href="css/style.css" />
   <script type="module" src="./js/main.js"></script>
 </head>
 <body>
   <header class="site-header">
-    <h1>Prince Gupta — Projects</h1>
-    <p id="project-count" class="count"></p>
+    <div class="nav-wrap">
+      <a class="brand" href="#about">Prince Gupta</a>
+      <nav aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects-section">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-toggle" type="button" class="theme-btn">Light mode</button>
+    </div>
   </header>
 
   <main class="container">
-    <section id="projects" class="grid" aria-label="Portfolio projects"></section>
+    <section id="about" class="hero card">
+      <img
+        src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='60' fill='%238eb4f5'/%3E%3Ccircle cx='60' cy='43' r='19' fill='%2311192a'/%3E%3Cpath d='M24 102c4-22 18-32 36-32s32 10 36 32c-10 8-22 13-36 13s-26-5-36-13z' fill='%2311192a'/%3E%3C/svg%3E"
+        alt="Profile avatar of Prince Gupta"
+        width="104"
+        height="104"
+      />
+      <div>
+        <h1>Hi, I'm Prince Gupta</h1>
+        <p>Computer Science student building responsive, accessible web apps with HTML, CSS, JavaScript, and Git.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Flexbox &amp; Grid</li>
+        <li>JavaScript (ES6)</li>
+        <li>Git &amp; GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects-section">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <div class="filters" aria-label="Filter projects">
+          <button type="button" class="filter-btn active" data-tech="All">All</button>
+          <button type="button" class="filter-btn" data-tech="HTML">HTML</button>
+          <button type="button" class="filter-btn" data-tech="CSS">CSS</button>
+          <button type="button" class="filter-btn" data-tech="JavaScript">JavaScript</button>
+        </div>
+      </div>
+      <p id="project-count" class="count"></p>
+      <div id="projects" class="grid"></div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact Me</h2>
+      <form id="contact-form" novalidate>
+        <input id="c-name" type="text" placeholder="Your name" />
+        <input id="c-email" type="email" placeholder="Your email" />
+        <textarea id="c-message" rows="3" placeholder="Your message"></textarea>
+        <button type="submit">Send Message</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2027 Prince Gupta &middot; Built with ES6 Modules</p>
+    <p>&copy; 2027 Prince Gupta &middot; <a href="https://github.com/princeguptacse/my-portfolio" target="_blank" rel="noopener noreferrer">GitHub</a></p>
   </footer>
 </body>
 </html>
-cat << 'EOF' > css/style.css
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-  background-color: #11192a;
-  color: #e7edf6;
-  line-height: 1.55;
-  padding: 40px 20px 56px;
-}
-
-.site-header {
-  max-width: 900px;
-  margin: 0 auto 28px;
-  text-align: center;
-}
-
-.site-header h1 {
-  color: #8eb4f5;
-  font-size: 2rem;
-  margin-bottom: 6px;
-}
-
-.count {
-  color: #9aa7bd;
-  font-size: 0.95rem;
-}
-
-.container {
-  max-width: 900px;
-  margin: 0 auto;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 20px;
-}
-
-.card {
-  background-color: #1b2439;
-  border: 1px solid #2b3750;
-  border-radius: 10px;
-  padding: 20px 22px;
-}
-
-.card h2 {
-  color: #8eb4f5;
-  font-size: 1.15rem;
-  margin-bottom: 8px;
-}
-
-.card p {
-  color: #cbd5e1;
-  font-size: 0.92rem;
-  margin-bottom: 12px;
-}
-
-.card .tech {
-  color: #7dd3fc;
-  font-size: 0.85rem;
-  font-weight: 500;
-  margin-bottom: 0;
-}
-
-.site-footer {
-  max-width: 900px;
-  margin: 36px auto 0;
-  text-align: center;
-  color: #94a3b8;
-  font-size: 0.85rem;
-}
