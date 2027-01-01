@@ -180,3 +180,9 @@ nav a:focus-visible {
   .card, body { animation: none; transition: none; }
   .grid .card:hover { transform: none; }
 }
+
+/* Keep hero painted immediately for optimal LCP */
+.hero, #skills, #contact {
+  animation: none;
+  opacity: 1;
+}
