@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Personal portfolio of Prince Gupta featuring responsive web development projects built with HTML, CSS, and ES6 JavaScript modules." />
+  <meta name="description" content="Personal portfolio of Prince Gupta featuring About, Skills, Projects, Education, and Contact sections." />
   <title>Prince Gupta — Portfolio</title>
   <link rel="preload" href="css/style.css" as="style" />
   <link rel="modulepreload" href="./js/data.js" />
@@ -20,6 +20,7 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects-section">Projects</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
       <button id="theme-toggle" type="button" class="theme-btn">Light mode</button>
@@ -67,8 +68,18 @@
       <div id="projects" class="grid"></div>
     </section>
 
+    <section id="education" class="card">
+      <h2>Education</h2>
+      <p><strong>B.Tech Computer Science</strong> &mdash; Bosscoder School of Technology</p>
+      <p style="color: var(--muted); font-size: 0.92rem; margin-top: 4px;">Developer Tooling &amp; Version Control, HTML &amp; CSS Foundations, CSS Layout Systems, JavaScript &amp; DOM</p>
+    </section>
+
     <section id="contact" class="card">
       <h2>Contact Me</h2>
+      <p style="margin-bottom: 14px; font-size: 0.92rem; color: var(--muted);">
+        Email: <a href="mailto:princeguptauser@gmail.com" style="color: var(--accent);">princeguptauser@gmail.com</a> &middot;
+        GitHub: <a href="https://github.com/princeguptacse" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">github.com/princeguptacse</a>
+      </p>
       <form id="contact-form" novalidate>
         <input id="c-name" type="text" placeholder="Your name" />
         <input id="c-email" type="email" placeholder="Your email" />
@@ -80,7 +91,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2027 Prince Gupta &middot; <a href="https://github.com/princeguptacse/my-portfolio" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    <p>&copy; 2027 Prince Gupta &middot; <a href="https://github.com/princeguptacse/my-portfolio" target="_blank" rel="noopener noreferrer">GitHub Repo</a></p>
   </footer>
 </body>
 </html>
